@@ -1,6 +1,8 @@
 function createGreeting(firstName, lastName,timeOfDay) {
+    let fullName = formatName(firstName, lastName);
+    let greeting = getGreeting(timeOfDay);
+    return `${greeting}, ${fullName}!`;
     
-    console.log("greeting");
 }
 
 function formatName(firstName, lastName) {
