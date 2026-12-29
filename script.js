@@ -1,7 +1,7 @@
 function createGreeting(firstName, lastName,timeOfDay) {
     let fullName = formatName(firstName, lastName);
     let greeting = getGreeting(timeOfDay);
-    return `${greeting}, ${fullName}!`;
+    return `${greeting}, ${fullName}`;
     
 }
 
@@ -18,3 +18,6 @@ function getGreeting(timeOfDay) {
         return "Good evening";
     }
 }
+console.log(createGreeting('Ava', 'Stone', 'morning'));
+console.log(createGreeting('Noah', 'Kim', 'evening'));
+console.log(createGreeting('Mina', 'Patel', 'afternoon'));
