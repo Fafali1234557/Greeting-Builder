@@ -8,5 +8,11 @@ function formatName(firstName, lastName) {
 }
 
 function getGreeting(timeOfDay) {
-    return `Good ${timeOfDay}`;
+    if (timeOfDay === "morning") {
+        return "Good morning";
+    } else if (timeOfDay === "afternoon") {
+        return "Good afternoon";
+    } else {
+        return "Good evening";
+    }
 }
