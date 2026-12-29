@@ -1,1 +1,27 @@
 # Greeting-Builder
+
+Build a small greeting helper. The main function, `createGreeting`, should take a person's first name, last name, and time of day, and return one greeting string.
+
+## Functions
+
+- `formatName(firstName, lastName)` should return the first and last name as one string.
+- `getGreeting(timeOfDay)` should return `"Good morning"`, `"Good afternoon"`, or `"Good evening"`.
+- `createGreeting(firstName, lastName, timeOfDay)` should use the other two functions and return the final greeting.
+
+## Sample Checks
+
+```js
+console.log(createGreeting('Ava', 'Stone', 'morning'));
+console.log(createGreeting('Noah', 'Kim', 'evening'));
+console.log(createGreeting('Mina', 'Patel', 'afternoon'));
+```
+
+## Expected Output
+
+```text
+Good morning, Ava Stone
+Good evening, Noah Kim
+Good afternoon, Mina Patel
+```
+
+Your functions should return strings. Use `console.log` only to test your answer.
